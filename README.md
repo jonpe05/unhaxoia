@@ -8,7 +8,7 @@ Cuenta de cultura gallega: @unhaxoia.
 
 | Nº | Título | Vídeo | Guion |
 |---|---|---|---|
-| 01 | ¿Te apellidas Castro? | Hecho, falta subir el archivo | [Guion](guiones/01-castro.md) |
+| 01 | ¿Te apellidas Castro? | [01-castro.mp4](01-castro.mp4) | [Guion](guiones/01-castro.md) |
 | 02 | Hablas gallego y no lo sabes | [02-palabras.mp4](02-palabras.mp4) | [Guion](guiones/02-palabras.md) |
 
 ## Carpetas
