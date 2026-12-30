@@ -1,6 +1,7 @@
 # 01 · ¿Te apellidas Castro?
 
-Estado: guion validado por Jon. Vídeo hecho (44,6 s). Pendiente de la persona gallega.
+Estado: guion y vídeo (44,6 s) validados por Jon. Pendiente de la persona gallega.
+Enlace del vídeo: https://raw.githubusercontent.com/jonpe05/unhaxoia/main/01-castro.mp4
 Formato: una línea por escena; | separa subfrases; {…} es cómo debe leerlo la voz.
 
 ```
